@@ -1,154 +1,247 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Lucas Soares - Desenvolvedor e Pesquisador de Tecnologias Imersivas">
-    <meta name="author" content="Lucas Soares">
-    
-    <title>LUK4Z</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Lucas Santos — desenvolvedor de software, formado em Sistemas de Informação pela UFPA.">
+  <meta name="author" content="Lucas Santos">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>LUK4Z</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/navigation.js" defer></script>
 </head>
 <body>
-    <div class="content-wrapper">
-        <header class="header">
-            <nav class="nav">
-                <a href="#" class="logo">LUK4Z</a>
-                
-                <ul class="nav-menu">
-                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
-                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
-                    <li><a href="#contato" class="nav-link">Contato</a></li>
-                </ul>
-                
-                <button class="theme-toggle" aria-label="Alternar tema">☀️</button>
-                <button class="mobile-menu-btn">☰</button>
-            </nav>
-        </header>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-        <main>
-            <section class="hero">
-                <div class="hero-content">
-                    <div class="hero-intro">
-                        <div class="hero-text">
-                            <h1 class="hero-title">
-                                Olá, eu sou <strong>Lucas Soares</strong>! 👋<br>
-                                <span class="hero-highlight">Desenvolvedor & Pesquisador</span>
-                            </h1>
-                        </div>
-                        <img src="foto-perfil.jpeg" alt="Foto de perfil de Lucas Santos" class="profile-image">
-                    </div>
-                    <p class="hero-subtitle">
-                        Desenvolvedor e pesquisador de tecnologias imersivas, recém-formado em Sistemas de Informação pela UFPA.
-                    </p>
-                    <a href="#projetos" class="cta-button">Veja meus projetos</a>
-                </div>
-            </section>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Lucas Santos - início">
+        <span class="brand-mark">LK</span>
+        <span class="brand-name">LUK4Z<span class="brand-dot">.</span></span>
+      </a>
 
-            <section id="sobre" class="section">
-                <h2 class="section-title">Sobre Mim</h2>
-                <div class="about-content">
-                    <p>
-                        Olá! Sou Lucas Santos, desenvolvedor e pesquisador de tecnologias imersivas, 
-                        recém-formado em Sistemas de Informação pela Universidade Federal do Pará (UFPA).
-                    </p>
-                    <p>
-                        Minha paixão está na intersecção entre o mundo físico e o digital, com foco em criar 
-                        experiências interativas através da Realidade Virtual (VR), Aumentada (AR) e Mista (MR). 
-                        Busco oportunidades para aplicar meu conhecimento em projetos inovadores.
-                    </p>
-                    <p>
-                        Atualmente estou aprofundando meus estudos em desenvolvimento web com Python e Django, 
-                        explorando frameworks como A-Frame e Three.js para criação de experiências VR na web.
-                    </p>
-                </div>
-            </section>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
 
-            <section id="projetos" class="section">
-                <h2 class="section-title">Projetos Destacados</h2>
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <h3 class="project-title">Tour Virtual FACOMP</h3>
-                        <p class="project-description">
-                            Tour virtual interativo da Faculdade de Computação, desenvolvido com 
-                            tecnologias web modernas para proporcionar uma experiência imersiva.
-                        </p>
-                        <div class="project-tags">
-                            <span class="project-tag">HTML5</span>
-                            <span class="project-tag">CSS3</span>
-                            <span class="project-tag">JavaScript</span>
-                            <span class="project-tag">WebGL</span>
-                        </div>
-                        <a href="https://github.com/DEV-LUK4Z/tour_virtual_facomp" class="project-link" target="_blank">Ver no GitHub</a>
-                    </article>
+      <div class="nav-menu" id="nav-menu">
+        <a class="nav-link active" href="#inicio">Início</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#competencias">Competências</a>
+        <a class="nav-link" href="#projetos">Projetos</a>
+        <a class="nav-link nav-contact" href="#contato">Contato</a>
+        <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.2A8.8 8.8 0 0 1 9.8 3.2 8.9 8.9 0 1 0 20.8 14.2Z"></path></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-                    <article class="project-card">
-                        <h3 class="project-title">Sistema de Cadastro</h3>
-                        <p class="project-description">
-                            Sistema completo de cadastro de usuários com validação de dados, 
-                            interface responsiva e funcionalidades de CRUD.
-                        </p>
-                        <div class="project-tags">
-                            <span class="project-tag">HTML</span>
-                            <span class="project-tag">CSS</span>
-                            <span class="project-tag">JavaScript</span>
-                            <span class="project-tag">LocalStorage</span>
-                        </div>
-                        <a href="https://github.com/DEV-LUK4Z/sistema_de_cadastro" class="project-link" target="_blank">Ver no GitHub</a>
-                    </article>
+  <main id="conteudo">
+    <section class="hero section-anchor" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> PORTFÓLIO PROFISSIONAL</p>
+          <p class="hero-greeting">Oi, sou eu</p>
+          <h1><span>LUK4Z</span></h1>
+          <h2>Desenvolvedor de Software</h2>
+          <p class="hero-description">
+            Bacharel em Sistemas de Informação pela UFPA. Tenho interesse no desenvolvimento
+            de soluções digitais, aplicações web e tecnologias que aproximam pessoas e informação.
+          </p>
 
-                    <article class="project-card">
-                        <h3 class="project-title">Verificador de Idade</h3>
-                        <p class="project-description">
-                            Aplicação web que verifica a idade do usuário e exibe informações 
-                            personalizadas com interface dinâmica e responsiva.
-                        </p>
-                        <div class="project-tags">
-                            <span class="project-tag">HTML</span>
-                            <span class="project-tag">CSS</span>
-                            <span class="project-tag">JavaScript</span>
-                            <span class="project-tag">DOM</span>
-                        </div>
-                        <a href="https://github.com/DEV-LUK4Z/verificador-de-idade" class="project-link" target="_blank">Ver no GitHub</a>
-                    </article>
-                </div>
-            </section>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">
+              Explorar projetos
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="#contato">Entrar em contato</a>
+          </div>
 
-            <section id="contato" class="section">
-                <div class="contact-content">
-                    <h2 class="section-title">Vamos Conversar</h2>
-                    <p class="contact-description">
-                        Estou sempre aberto a novas oportunidades e colaborações. 
-                        Sinta-se à vontade para entrar em contato.
-                    </p>
-                    
-                    <a href="mailto:contato.lucas.soares.dev@gmail.com" class="contact-email">
-                        contato.lucas.soares.dev@gmail.com
-                    </a>
-                    
-                    <div class="social-links">
-                        <a href="https://github.com/DEV-LUK4Z" class="social-link" target="_blank">GitHub</a>
-                        <a href="https://linkedin.com/in/luk4z" class="social-link" target="_blank">LinkedIn</a>
-                        <a href="https://instagram.com/lucas.nao.sabe" class="social-link" target="_blank">Instagram</a>
-                    </div>
-                </div>
-            </section>
-        </main>
+          <div class="hero-meta">
+            <span><strong>Formação</strong> Sistemas de Informação</span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span><strong>Instituição</strong> UFPA</span>
+          </div>
+        </div>
 
-        <footer class="footer">
-            <p>&copy; <span id="current-date"></span>
-                <strong>Lucas Soares</strong>. Todos os direitos reservados.
-            </p>
-        </footer>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <div class="photo-accent"></div>
+            <img src="foto-perfil.jpeg" alt="Foto de perfil de Lucas Santos" class="profile-image">
+            <div class="photo-caption">
+              <span class="caption-line"></span>
+              <span>Desenvolvimento · Tecnologia · Inovação</span>
+            </div>
+          </div>
+          <div class="visual-index" aria-hidden="true">01 / 04</div>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#sobre" aria-label="Ir para a seção Sobre">
+        <span></span> Role para explorar
+      </a>
+    </section>
+
+    <section class="section section-light section-anchor" id="sobre">
+      <div class="container two-column">
+        <div class="section-heading">
+          <p class="eyebrow">01 — PERFIL</p>
+          <h2>Sobre <span>mim</span></h2>
+          <p class="section-lead">Tecnologia com propósito, organização e foco em resolver problemas.</p>
+        </div>
+        <div class="about-copy">
+          <p>
+            Sou bacharel em Sistemas de Informação pela Universidade Federal do Pará (UFPA),
+            com interesse em desenvolvimento de software e construção de soluções digitais.
+          </p>
+          <p>
+            Minha trajetória acadêmica envolveu atividades de tutoria em informática,
+            apoio técnico e participação em projetos de extensão. Essas experiências
+            fortaleceram minha capacidade de aprender, colaborar e traduzir necessidades
+            em soluções práticas.
+          </p>
+          <p>
+            Também tenho interesse em tecnologias imersivas, como Realidade Virtual,
+            Aumentada e experiências interativas na web. Busco evoluir continuamente
+            por meio de projetos, estudo e aplicação prática.
+          </p>
+          <a class="text-link" href="https://github.com/DEV-LUK4Z" target="_blank" rel="noopener noreferrer">
+            Conheça meu GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="competencias">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <p class="eyebrow">02 — CONHECIMENTOS</p>
+          <h2>Competências e <span>tecnologias</span></h2>
+          <p class="section-lead">Ferramentas e áreas que fazem parte da minha jornada de desenvolvimento.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-number">01</div>
+            <div class="skill-icon" aria-hidden="true">⌘</div>
+            <h3>Desenvolvimento web</h3>
+            <p>Construção de interfaces, estruturação de páginas e aplicações interativas.</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">02</div>
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <h3>Lógica e backend</h3>
+            <p>Fundamentos de programação, APIs e desenvolvimento de regras de negócio.</p>
+            <div class="tag-list"><span>Python</span><span>Java</span><span>FastAPI</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">03</div>
+            <div class="skill-icon" aria-hidden="true">▤</div>
+            <h3>Dados e persistência</h3>
+            <p>Modelagem relacional, organização e consulta de dados para aplicações.</p>
+            <div class="tag-list"><span>SQL</span><span>Banco de dados</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-number">04</div>
+            <div class="skill-icon" aria-hidden="true">◈</div>
+            <h3>Tecnologias imersivas</h3>
+            <p>Exploração de experiências digitais interativas e ambientes tridimensionais.</p>
+            <div class="tag-list"><span>VR</span><span>WebGL</span><span>Three.js</span></div>
+          </article>
+        </div>
+        <p class="skills-note">As tecnologias listadas representam áreas de estudo e prática; o nível de domínio varia conforme a ferramenta.</p>
+      </div>
+    </section>
+
+    <section class="section section-light section-anchor" id="projetos">
+      <div class="container">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">03 — PORTFÓLIO</p>
+            <h2>Projetos em <span>destaque</span></h2>
+            <p class="section-lead">Alguns trabalhos e exercícios que demonstram minha evolução técnica.</p>
+          </div>
+          <a class="text-link projects-all" href="https://github.com/DEV-LUK4Z?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Todos os repositórios <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-topline"><span>PROJETO 01</span><span class="project-type">Experiência web</span></div>
+            <div class="project-visual visual-blue" aria-hidden="true">
+              <div class="browser-window"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-content"><div class="browser-sidebar"></div><div class="browser-main"><b></b><b></b><b></b></div></div></div>
+            </div>
+            <div class="project-body">
+              <h3>Tour Virtual FACOMP</h3>
+              <p>Tour virtual interativo da Faculdade de Computação, com foco em apresentar os espaços por meio de uma experiência digital imersiva.</p>
+              <div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WebGL</span></div>
+              <a class="project-link" href="https://github.com/DEV-LUK4Z/tour_virtual_facomp" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline"><span>PROJETO 02</span><span class="project-type">Aplicação web</span></div>
+            <div class="project-visual visual-slate" aria-hidden="true">
+              <div class="form-preview"><div class="form-preview-title"></div><div class="form-preview-line"></div><div class="form-preview-line short"></div><div class="form-preview-button"></div></div>
+            </div>
+            <div class="project-body">
+              <h3>Sistema de Cadastro</h3>
+              <p>Aplicação para cadastro e gerenciamento de usuários, com validação de dados e operações de criação, leitura, atualização e exclusão.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span></div>
+              <a class="project-link" href="https://github.com/DEV-LUK4Z/sistema_de_cadastro" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline"><span>PROJETO 03</span><span class="project-type">Ferramenta web</span></div>
+            <div class="project-visual visual-gray" aria-hidden="true">
+              <div class="age-preview"><span>IDADE</span><strong>25</strong><small>anos</small><div class="age-line"></div></div>
+            </div>
+            <div class="project-body">
+              <h3>Verificador de Idade</h3>
+              <p>Aplicação web que recebe dados do usuário e apresenta um resultado dinâmico por meio de manipulação do DOM.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DOM</span></div>
+              <a class="project-link" href="https://github.com/DEV-LUK4Z/verificador-de-idade" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-anchor" id="contato">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow eyebrow-light">04 — CONTATO</p>
+          <h2>Vamos construir<br><span>algo relevante?</span></h2>
+          <p class="contact-copy">Estou aberto a oportunidades profissionais, colaboração em projetos e conversas sobre tecnologia.</p>
+        </div>
+        <div class="contact-panel">
+          <span class="contact-label">FALE COMIGO</span>
+          <a class="contact-email" href="mailto:contato.lucas.soares.dev@gmail.com">contato.lucas.soares.dev@gmail.com</a>
+          <div class="contact-socials">
+            <a href="https://github.com/DEV-LUK4Z" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            <a href="https://linkedin.com/in/luk4z" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+            <a href="https://instagram.com/lucas.nao.sabe" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#inicio">LK<span>.</span></a>
+      <p>© <span id="current-year">2026</span> Lucas Santos. Todos os direitos reservados.</p>
+      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
     </div>
-
-    <script src="js/theme.js"></script>
-    <script src="js/navigation.js"></script>
-    <script src="js/footer.js"></script>
+  </footer>
 </body>
 </html>

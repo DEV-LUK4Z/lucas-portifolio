@@ -1,29 +1,39 @@
-class ThemeToggle {
-    constructor() {
-        this.themeToggle = document.querySelector('.theme-toggle');
-        this.currentTheme = localStorage.getItem('theme') || 'dark';
-        
-        this.init();
-    }
+/* Alternância de tema com persistência local. O padrão é claro/corporativo. */
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.querySelector(".theme-toggle");
+  const root = document.documentElement;
 
-    init() {
-        this.setTheme(this.currentTheme);
-        this.themeToggle.addEventListener('click', () => this.toggleTheme());
-    }
+  if (!toggle) return;
 
-    setTheme(theme) {
-        document.documentElement.setAttribute('data-theme', theme);
-        this.themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
-        localStorage.setItem('theme', theme);
-        this.currentTheme = theme;
-    }
+  let savedTheme = "light";
+  try {
+    savedTheme = localStorage.getItem("portfolio-theme") || "light";
+  } catch (error) {
+    // O site continua funcional mesmo se o navegador bloquear localStorage.
+  }
 
-    toggleTheme() {
-        const newTheme = this.currentTheme === 'light' ? 'dark' : 'light';
-        this.setTheme(newTheme);
-    }
-}
+  const applyTheme = (theme) => {
+    const normalizedTheme = theme === "dark" ? "dark" : "light";
+    root.setAttribute("data-theme", normalizedTheme);
+    toggle.setAttribute(
+      "aria-label",
+      normalizedTheme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"
+    );
+    toggle.setAttribute(
+      "title",
+      normalizedTheme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"
+    );
+  };
 
-document.addEventListener('DOMContentLoaded', () => {
-    new ThemeToggle();
+  applyTheme(savedTheme);
+
+  toggle.addEventListener("click", () => {
+    const nextTheme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(nextTheme);
+    try {
+      localStorage.setItem("portfolio-theme", nextTheme);
+    } catch (error) {
+      // A preferência vale durante a sessão atual.
+    }
+  });
 });
